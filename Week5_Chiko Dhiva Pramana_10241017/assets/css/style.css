@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+:root {
+  --accent: #ff4d88;
+  --accent2: #ff7ca8;
+  --white: #ffffff;
+  --bg1: #ffb6c1;
+  --bg2: #ff4d6d;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2));
+  overflow-x: hidden;
+  color: #333;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ===== Title ===== */
+.page-title {
+  text-align: center;
+  font-size: 54px;
+  font-weight: 800;
+  color: var(--white);
+  margin: 60px 0 40px 0;
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+/* ===== Table / Form Container ===== */
+.table-wrapper {
+  max-width: 1000px;
+  margin: 40px auto; /* 🔹 tambah jarak vertikal antar elemen */
+  padding: 30px 30px 40px 30px;
+  position: relative;
+  z-index: 2;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== Table ===== */
+.activity-list {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 16px;
+}
+
+.activity-list th {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  text-align: center;
+  padding: 16px;
+  border-radius: 12px 12px 0 0;
+  letter-spacing: 0.5px;
+}
+
+.activity-list td {
+  font-size: 18px;
+  font-weight: 700;
+  color: #dd18a2;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 20px 16px;
+  text-align: center;
+  border-radius: 0 0 12px 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.activity-list tr:hover td {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(255, 92, 158, 0.25);
+}
+
+/* ===== Links ===== */
+a.small {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+a.small:hover {
+  color: #ff005d;
+  text-decoration: underline;
+}
+
+/* ===== Form Elements ===== */
+label {
+  display: block;
+  font-weight: 600;
+  color: var(--white);
+  font-size: 18px;
+  margin-top: 12px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+input[type="text"],
+textarea,
+select {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: none;
+  font-size: 17px;
+  margin-top: 6px;
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ===== Button Container ===== */
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  flex: 1;
+  max-width: 150px;
+  text-align: center;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 15px rgba(255, 92, 158, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 92, 158, 0.35);
+}
+
+/* ===== Cursor Love ===== */
+body, a, button {
+  cursor: url("data:image/svg+xml;utf8,\
+  <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='28' height='28'>\
+  <path fill='%23ff3366' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 \
+  2 6 4 4 6.5 4c1.74 0 3.41 1.01 4.13 2.44C11.09 5.01 12.76 4 14.5 4 \
+  17 4 19 6 19 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/>\
+  </svg>") 12 12, auto;
+}
+
+/* ===== Floating Hearts ===== */
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #ff3366;
+  font-size: 42px;
+  animation: floatUp 10s linear infinite;
+  opacity: 0.9;
+  z-index: 0;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh) scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .page-title { font-size: 38px; }
+  .btn { max-width: 120px; font-size: 15px; }
+  .activity-list td, .activity-list th { font-size: 15px; }
+}

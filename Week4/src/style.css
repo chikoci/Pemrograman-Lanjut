@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    cursor: url('itk.cur'), auto;
+    background: linear-gradient(to bottom, #0057b8, #e6d0a3);
+    background-attachment: fixed; /* supaya full sampai bawah */
+}
+
+/* Judul Utama */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #002147;
+    margin-bottom: 10px;
+    border-bottom: 4px solid #002147; 
+    padding-bottom: 10px;
+}
+
+/* Sub Judul */
+h2 {
+    color: #003366;
+    font-size: 32px;
+    margin: 30px 0 15px 0;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #0057b8, #003366);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #003366, #0057b8);
+    transform: scale(1.05);
+}
+
+/* Tabel */
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    background: rgba(255,255,255,0.95);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #002147;  /* biru tua pekat */
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+td {
+    font-size: 18px;
+    text-align: left;
+}
+
+
+/* Link hapus */
+a.hapus {
+    color: #d50000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a.hapus:hover {
+    color: #ff1744;
+    text-decoration: underline;
+}
+
+/* Form */
+.form-container {
+    width: 400px;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    margin-top: 50px;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    text-align: left;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.form-container label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.form-container .btn {
+    display: block;
+    width: 100%;           
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px;         
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none; 
+    box-sizing: border-box;
+}
+
+.form-container .btn {
+    background: linear-gradient(135deg, #0057b8, #003366);
+    color: white;
+}
+.form-container .btn:hover {
+    background: linear-gradient(135deg, #003366, #0057b8);
+    transform: scale(1.02);
+}
+
+.form-container .btn.back {
+    background: linear-gradient(135deg, #b0bec5, #37474f);
+    color: white;
+}
+.form-container .btn.back:hover {
+    background: linear-gradient(135deg, #37474f, #b0bec5);
+    transform: scale(1.02);
+}
